@@ -1,0 +1,53 @@
+[
+
+    {
+  
+      "user_id": 1,
+  
+      "content_id": 1,
+  
+      "watched_seconds": 140,
+  
+      "content_length": 180,
+  
+      "liked": true,
+  
+      "commented": false,
+  
+      "shared": false,
+  
+      "saved": true,
+  
+      "skipped_fast": false,
+  
+      "timestamp": "2026-01-20T14:30:00"
+  
+    },
+  
+    {
+  
+      "user_id": 1,
+  
+      "content_id": 2,
+  
+      "watched_seconds": 3,
+  
+      "content_length": 60,
+  
+      "liked": false,
+  
+      "commented": false,
+  
+      "shared": false,
+  
+      "saved": false,
+  
+      "skipped_fast": true,
+  
+      "timestamp": "2026-01-20T14:31:10"
+  
+    }
+  
+  ]
+  
+  
